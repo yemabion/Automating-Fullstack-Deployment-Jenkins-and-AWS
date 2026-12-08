@@ -25,7 +25,7 @@ function App() {
 
   return (
     <main className="app">
-      <h1>Full-Stack Deployment Dashboard</h1>
+      <h1>Full-Stack Deployment Dashboard - CI/CD Update</h1>
       {state.loading && <p data-testid="loading">Checking backend…</p>}
       {state.error && (
         <p data-testid="error" className="status-error">
