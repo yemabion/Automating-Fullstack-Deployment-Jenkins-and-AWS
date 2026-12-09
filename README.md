@@ -20,6 +20,7 @@ The goal of this project was to automate the build, test, containerization, imag
 - **Terraform state:** S3 remote state with versioning and encryption, plus DynamoDB state locking.
 
 ## Architecture
+![AWS Full-Stack Deployment Architecture](architecture.png)
 
 The design separates public ingress from application workloads running in private subnets.
 
